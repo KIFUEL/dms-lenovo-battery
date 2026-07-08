@@ -1,0 +1,11 @@
+{
+  "id": "dmsLenovoBattery",
+  "name": "Lenovo Battery Settings",
+  "description": "Dank Material Shell battery widget, with support for Lenovo Conservation Mode",
+  "version": "1.0.0",
+  "author": "kifuel",
+  "icon": "battery_full",
+  "type": "widget",
+  "component": "./Widget.qml",
+  "permissions": ["settings_read", "settings_write", "process"]
+}
